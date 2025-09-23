@@ -9,6 +9,7 @@ import {
   TEMP_RANGE,
 } from "./constants";
 import { useDebounce } from "./hooks/useDebounce";
+import FilterSidebar from "./components/FilterSidebar";
 
 function App() {
   const [selectedSpecies, setSelectedSpecies] = useState(ALL_SPECIES);
@@ -67,7 +68,24 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route
           path="/oceanmap"
-          element={<OceanMapComponent dataPoints={filteredData} />}
+          element={
+            <div className="flex h-screen w-screen bg-gray-900 overflow-hidden">
+              <FilterSidebar
+                selectedSpecies={selectedSpecies}
+                onSpeciesChange={setSelectedSpecies}
+                temperatureRange={temperatureRange}
+                onTemperatureChange={handleTemperatureChange}
+                salinityRange={salinityRange}
+                onSalinityChange={handleSalinityChange}
+                dataCount={filteredData.length}
+                isCollapsed={isSidebarCollapsed}
+                onToggle={() => setIsSidebarCollapsed(!isSidebarCollapsed)}
+              />
+              <main className="flex-1">
+                <OceanMapComponent dataPoints={filteredData} />
+              </main>
+            </div>
+          }
         />
       </Routes>
     </BrowserRouter>

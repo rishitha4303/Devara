@@ -14,9 +14,9 @@ const OceanMapComponent = ({ dataPoints }) => {
     // Make sure you set the height and width of the map container otherwise the map won't show
     <MapContainer
       center={[latitude, longitude]}
-      zoom={3}
+      zoom={2}
       ref={mapRef}
-      style={{ height: "80vh", width: "80vw" }}
+      style={{ height: "100vh", width: "100vw" }}
       scrollWheelZoom={false}
     >
       <TileLayer attribution={maptiler.attribution} url={maptiler.url} />
