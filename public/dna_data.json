@@ -1,0 +1,513 @@
+{
+  "species": [
+    {
+      "id": 1,
+      "name": "Atlantic Cod",
+      "scientific_name": "Gadus morhua",
+      "habitat": "Cold Atlantic waters",
+      "conservation": "Vulnerable",
+      "coordinates": {"lat": 60.0, "lng": -40.0},
+      "region": "North Atlantic",
+      "sample_sequence": "ATGCCGTACGAATTCGCTAGCGGATCCAAGCTTATCGATACCGTCGACCTCGAGGGCCCAGATCTGGATCCGCTAGCGAATTCGTACGGCCATGGAAGCTTGCATGCCTGCAGGTCGACTCTAGAGGATCCCGGGTTTTCCCAGTCACGACGTTGTAAAACGAC"
+    },
+    {
+      "id": 2,
+      "name": "Pacific Salmon",
+      "scientific_name": "Oncorhynchus kisutch",
+      "habitat": "Pacific Ocean and rivers",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 50.0, "lng": -125.0},
+      "region": "North Pacific",
+      "sample_sequence": "GCATGCCTGCAGGTCGACTCTAGAGGATCCCGGGTTTTCCCAGTCACGACGTTGTAAAACGACGGCCAGTGAATTGTAATACGACTCACTATAGGGCGAATTGGGATCCAAAGCATGCCGTACGAATTCGCTAGCGGATCCAAGCTTATCGATACCGTCGACCTC"
+    },
+    {
+      "id": 3,
+      "name": "Blue Tuna",
+      "scientific_name": "Thunnus thynnus",
+      "habitat": "Atlantic and Mediterranean",
+      "conservation": "Endangered",
+      "coordinates": {"lat": 40.0, "lng": -30.0},
+      "region": "Atlantic & Mediterranean",
+      "sample_sequence": "TGCAGCATGCCGTACGAATTCGCTAGCGGATCCAAGCTTATCGATACCGTCGACCTCGAGGGCCCAGATCTGGATCCGCTAGCGAATTCGTACGGCCATGGAAGCTTGCATGCCTGCAGGTCGACTCTAGAGGATCCCGGGTTTTCCCAGTCACGACGTTGTAAA"
+    },
+    {
+      "id": 4,
+      "name": "Great White Shark",
+      "scientific_name": "Carcharodon carcharias",
+      "habitat": "Coastal waters worldwide",
+      "conservation": "Vulnerable",
+      "coordinates": {"lat": -34.0, "lng": 18.5},
+      "region": "South African Coast",
+      "sample_sequence": "CGACTACGGCATGCGACTACGGCATGCGACTACGGCATGCGACTACGGCATGCGACTACGGCATGCGACTACGGCATGCGACTACGGCATGCGACTACGGCATGCGACTACGGCATGCGACTACGGCATGCGACTACGGCATGCGACTACGGCATGCGAC"
+    },
+    {
+      "id": 5,
+      "name": "Green Sea Turtle",
+      "scientific_name": "Chelonia mydas",
+      "habitat": "Tropical and subtropical waters",
+      "conservation": "Endangered",
+      "coordinates": {"lat": 25.0, "lng": -80.0},
+      "region": "Caribbean Sea",
+      "sample_sequence": "ATCGGCTAGCTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGATCGTAGCGAT"
+    },
+    {
+      "id": 6,
+      "name": "European Hake",
+      "scientific_name": "Merluccius merluccius",
+      "habitat": "Eastern Atlantic and Mediterranean",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 42.0, "lng": 3.0},
+      "region": "Mediterranean Sea",
+      "sample_sequence": "ACTGGTACGTAGCGATCGTAGCGATCGTACGTAGCGATCGTAGCGATCGTACGTAGCGATCGTAGCGATCGTACGTAGCGATCGTAGCGATCGTACGTAGCGATCGTAGCGATCGTACGTAGCGATCGTAGCGATCGTACGTAGCGATCGTAGCGATCGTACGTA"
+    },
+    {
+      "id": 7,
+      "name": "Antarctic Krill",
+      "scientific_name": "Euphausia superba",
+      "habitat": "Southern Ocean",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": -70.0, "lng": 0.0},
+      "region": "Antarctic Waters",
+      "sample_sequence": "GATCTCGAACGTGCTATGCATGCTACGTATGCATGCTACGTATGCATGCTACGTATGCATGCTACGTATGCATGCTACGTATGCATGCTACGTATGCATGCTACGTATGCATGCTACGTATGCATGCTACGTATGCATGCTACGTATGCATGCTACGTATGCA"
+    },
+    {
+      "id": 8,
+      "name": "Common Octopus",
+      "scientific_name": "Octopus vulgaris",
+      "habitat": "Temperate ocean waters",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 35.0, "lng": 14.0},
+      "region": "Mediterranean Sea",
+      "sample_sequence": "TGACCATCGTCATGCATGCTGACCATCGTCATGCATGCTGACCATCGTCATGCATGCTGACCATCGTCATGCATGCTGACCATCGTCATGCATGCTGACCATCGTCATGCATGCTGACCATCGTCATGCATGCTGACCATCGTCATGCATGCTGACCATC"
+    },
+    {
+      "id": 9,
+      "name": "Mako Shark",
+      "scientific_name": "Isurus oxyrinchus",
+      "habitat": "Offshore temperate and tropical seas",
+      "conservation": "Endangered",
+      "coordinates": {"lat": 30.0, "lng": -90.0},
+      "region": "Gulf of Mexico",
+      "sample_sequence": "CGATCGATCGATGCATGCATGCATCGATCGATCGATGCATGCATGCATCGATCGATCGATGCATGCATGCATCGATCGATCGATGCATGCATGCATCGATCGATCGATGCATGCATGCATCGATCGATCGATGCATGCATGCATCGATCGATCGATGCAT"
+    },
+    {
+      "id": 10,
+      "name": "Yellowfin Tuna",
+      "scientific_name": "Thunnus albacares",
+      "habitat": "Tropical and subtropical oceans",
+      "conservation": "Near Threatened",
+      "coordinates": {"lat": 10.0, "lng": -140.0},
+      "region": "Central Pacific",
+      "sample_sequence": "GCTAGCTAGCTAGCATGCATGCATGCTAGCTAGCTAGCATGCATGCATGCTAGCTAGCTAGCATGCATGCATGCTAGCTAGCTAGCATGCATGCATGCTAGCTAGCTAGCATGCATGCATGCTAGCTAGCTAGCATGCATGCATGCTAGCTAGCTAGCAT"
+    },
+    {
+      "id": 11,
+      "name": "Hammerhead Shark",
+      "scientific_name": "Sphyrna mokarran",
+      "habitat": "Warm coastal waters",
+      "conservation": "Critically Endangered",
+      "coordinates": {"lat": 26.0, "lng": -80.0},
+      "region": "Florida Coast",
+      "sample_sequence": "TGCATGCATGCGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACTACGACT"
+    },
+    {
+      "id": 12,
+      "name": "Whale Shark",
+      "scientific_name": "Rhincodon typus",
+      "habitat": "Tropical and warm oceans",
+      "conservation": "Endangered",
+      "coordinates": {"lat": 0.0, "lng": 120.0},
+      "region": "Indo-Pacific",
+      "sample_sequence": "ACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGT"
+    },
+    {
+      "id": 13,
+      "name": "Humpback Whale",
+      "scientific_name": "Megaptera novaeangliae",
+      "habitat": "Oceans worldwide",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 60.0, "lng": -150.0},
+      "region": "Gulf of Alaska",
+      "sample_sequence": "GGCGGCGGCGGCATGCATGCATGCGGCGGCGGCGGCATGCATGCATGCGGCGGCGGCGGCATGCATGCATGCGGCGGCGGCGGCATGCATGCATGCGGCGGCGGCGGCATGCATGCATGCGGCGGCGGCGGCATGCATGCATGCGGCGGCGGCGGCATGC"
+    },
+    {
+      "id": 14,
+      "name": "Blue Whale",
+      "scientific_name": "Balaenoptera musculus",
+      "habitat": "Deep ocean waters",
+      "conservation": "Endangered",
+      "coordinates": {"lat": -40.0, "lng": 150.0},
+      "region": "Southern Ocean",
+      "sample_sequence": "AAAAGGGGCCCCTTTTAAAAGGGGCCCCTTTTAAAAGGGGCCCCTTTTAAAAGGGGCCCCTTTTAAAAGGGGCCCCTTTTAAAAGGGGCCCCTTTTAAAAGGGGCCCCTTTTAAAAGGGGCCCCTTTTAAAAGGGGCCCCTTTTAAAAGGGGCCCCTTTT"
+    },
+    {
+      "id": 15,
+      "name": "Bottlenose Dolphin",
+      "scientific_name": "Tursiops truncatus",
+      "habitat": "Coastal and offshore waters",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 28.0, "lng": -82.0},
+      "region": "Gulf of Mexico",
+      "sample_sequence": "ATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGAT"
+    },
+    {
+      "id": 16,
+      "name": "Loggerhead Turtle",
+      "scientific_name": "Caretta caretta",
+      "habitat": "Temperate and tropical waters",
+      "conservation": "Vulnerable",
+      "coordinates": {"lat": 35.0, "lng": -75.0},
+      "region": "Atlantic Coast",
+      "sample_sequence": "TTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGC"
+    },
+    {
+      "id": 17,
+      "name": "Hawksbill Turtle",
+      "scientific_name": "Eretmochelys imbricata",
+      "habitat": "Tropical coral reefs",
+      "conservation": "Critically Endangered",
+      "coordinates": {"lat": 18.0, "lng": -64.0},
+      "region": "Caribbean",
+      "sample_sequence": "CGCGCGCGCGATATATATACGCGCGCGCGATATATATACGCGCGCGCGATATATATACGCGCGCGCGATATATATACGCGCGCGCGATATATATACGCGCGCGCGATATATATACGCGCGCGCGATATATATACGCGCGCGCGATATATATACGCGCGCG"
+    },
+    {
+      "id": 18,
+      "name": "Leatherback Turtle",
+      "scientific_name": "Dermochelys coriacea",
+      "habitat": "Open oceans worldwide",
+      "conservation": "Vulnerable",
+      "coordinates": {"lat": 40.0, "lng": -70.0},
+      "region": "North Atlantic",
+      "sample_sequence": "GCGCATATATGCGCATATATGCGCATATATGCGCATATATGCGCATATATGCGCATATATGCGCATATATGCGCATATATGCGCATATATGCGCATATATGCGCATATATGCGCATATATGCGCATATATGCGCATATATGCGCATATATGCGCATATAT"
+    },
+    {
+      "id": 19,
+      "name": "Sperm Whale",
+      "scientific_name": "Physeter macrocephalus",
+      "habitat": "Deep oceans worldwide",
+      "conservation": "Vulnerable",
+      "coordinates": {"lat": 20.0, "lng": -160.0},
+      "region": "Central Pacific",
+      "sample_sequence": "TTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAA"
+    },
+    {
+      "id": 20,
+      "name": "Orca",
+      "scientific_name": "Orcinus orca",
+      "habitat": "Oceans worldwide",
+      "conservation": "Data Deficient",
+      "coordinates": {"lat": 47.0, "lng": -122.0},
+      "region": "Pacific Northwest",
+      "sample_sequence": "AATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGG"
+    },
+    {
+      "id": 21,
+      "name": "Giant Squid",
+      "scientific_name": "Architeuthis dux",
+      "habitat": "Deep ocean waters",
+      "conservation": "Data Deficient",
+      "coordinates": {"lat": -45.0, "lng": 170.0},
+      "region": "Southern Pacific",
+      "sample_sequence": "CATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATG"
+    },
+    {
+      "id": 22,
+      "name": "Portuguese Man o' War",
+      "scientific_name": "Physalia physalis",
+      "habitat": "Surface of tropical oceans",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 25.0, "lng": -80.0},
+      "region": "Atlantic Ocean",
+      "sample_sequence": "TACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGT"
+    },
+    {
+      "id": 23,
+      "name": "Box Jellyfish",
+      "scientific_name": "Chironex fleckeri",
+      "habitat": "Coastal waters of northern Australia",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": -16.0, "lng": 145.0},
+      "region": "Great Barrier Reef",
+      "sample_sequence": "GTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCA"
+    },
+    {
+      "id": 24,
+      "name": "Clownfish",
+      "scientific_name": "Amphiprion ocellatus",
+      "habitat": "Coral reefs and lagoons",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": -18.0, "lng": 147.0},
+      "region": "Great Barrier Reef",
+      "sample_sequence": "AGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCATGCAGCTGCAT"
+    },
+    {
+      "id": 25,
+      "name": "Barracuda",
+      "scientific_name": "Sphyraena barracuda",
+      "habitat": "Tropical and subtropical oceans",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 24.0, "lng": -81.0},
+      "region": "Florida Keys",
+      "sample_sequence": "CCCGGGAAATTTCCCGGGAAATTTCCCGGGAAATTTCCCGGGAAATTTCCCGGGAAATTTCCCGGGAAATTTCCCGGGAAATTTCCCGGGAAATTTCCCGGGAAATTTCCCGGGAAATTTCCCGGGAAATTTCCCGGGAAATTTCCCGGGAAATTTCCC"
+    },
+    {
+      "id": 26,
+      "name": "Moray Eel",
+      "scientific_name": "Gymnothorax javanicus",
+      "habitat": "Coral reefs and rocky crevices",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 7.0, "lng": 125.0},
+      "region": "Philippines",
+      "sample_sequence": "TTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAA"
+    },
+    {
+      "id": 27,
+      "name": "Manta Ray",
+      "scientific_name": "Mobula birostris",
+      "habitat": "Tropical and subtropical waters",
+      "conservation": "Vulnerable",
+      "coordinates": {"lat": -23.0, "lng": 113.0},
+      "region": "Indian Ocean",
+      "sample_sequence": "GGCGCCATTAATGGCGCCATTAATGGCGCCATTAATGGCGCCATTAATGGCGCCATTAATGGCGCCATTAATGGCGCCATTAATGGCGCCATTAATGGCGCCATTAATGGCGCCATTAATGGCGCCATTAATGGCGCCATTAATGGCGCCATTAAT"
+    },
+    {
+      "id": 28,
+      "name": "Electric Ray",
+      "scientific_name": "Torpedo californica",
+      "habitat": "Sandy bottoms in temperate waters",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 34.0, "lng": -119.0},
+      "region": "California Coast",
+      "sample_sequence": "CCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAA"
+    },
+    {
+      "id": 29,
+      "name": "Stingray",
+      "scientific_name": "Dasyatis pastinaca",
+      "habitat": "Sandy and muddy seabeds",
+      "conservation": "Vulnerable",
+      "coordinates": {"lat": 36.0, "lng": 28.0},
+      "region": "Mediterranean Sea",
+      "sample_sequence": "ATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGCATGC"
+    },
+    {
+      "id": 30,
+      "name": "Seahorse",
+      "scientific_name": "Hippocampus kuda",
+      "habitat": "Shallow tropical marine waters",
+      "conservation": "Vulnerable",
+      "coordinates": {"lat": 1.0, "lng": 103.0},
+      "region": "Southeast Asia",
+      "sample_sequence": "GAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTCGAATTC"
+    },
+    {
+      "id": 31,
+      "name": "Pufferfish",
+      "scientific_name": "Tetraodon nigroviridis",
+      "habitat": "Tropical and subtropical waters",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 13.0, "lng": 100.0},
+      "region": "Thailand",
+      "sample_sequence": "CGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGATCCGAT"
+    },
+    {
+      "id": 32,
+      "name": "Angelfish",
+      "scientific_name": "Pomacanthus imperator",
+      "habitat": "Coral reefs",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": -8.0, "lng": 115.0},
+      "region": "Indonesia",
+      "sample_sequence": "TTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGG"
+    },
+    {
+      "id": 33,
+      "name": "Grouper",
+      "scientific_name": "Epinephelus lanceolatus",
+      "habitat": "Coral reefs and rocky areas",
+      "conservation": "Vulnerable",
+      "coordinates": {"lat": -20.0, "lng": 57.0},
+      "region": "Mauritius",
+      "sample_sequence": "GGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTT"
+    },
+    {
+      "id": 34,
+      "name": "Parrotfish",
+      "scientific_name": "Scarus guacamaia",
+      "habitat": "Coral reefs and seagrass beds",
+      "conservation": "Near Threatened",
+      "coordinates": {"lat": 18.0, "lng": -77.0},
+      "region": "Jamaica",
+      "sample_sequence": "AAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTTCCAAGGTT"
+    },
+    {
+      "id": 35,
+      "name": "Surgeon Fish",
+      "scientific_name": "Paracanthurus hepatus",
+      "habitat": "Coral reefs",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": -14.0, "lng": -171.0},
+      "region": "Samoa",
+      "sample_sequence": "CCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAAGGCCTTAA"
+    },
+    {
+      "id": 36,
+      "name": "Wrasse",
+      "scientific_name": "Labroides dimidiatus",
+      "habitat": "Coral reefs",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": -12.0, "lng": 96.0},
+      "region": "Christmas Island",
+      "sample_sequence": "GGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAAT"
+    },
+    {
+      "id": 37,
+      "name": "Triggerfish",
+      "scientific_name": "Balistoides conspicillum",
+      "habitat": "Coral reefs and lagoons",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 4.0, "lng": 73.0},
+      "region": "Maldives",
+      "sample_sequence": "CCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGGCCCAAAGGG"
+    },
+    {
+      "id": 38,
+      "name": "Lionfish",
+      "scientific_name": "Pterois volitans",
+      "habitat": "Coral reefs",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 26.0, "lng": -80.0},
+      "region": "Florida",
+      "sample_sequence": "AAATTTCCCGGGTTTAAATTTCCCGGGTTTAAATTTCCCGGGTTTAAATTTCCCGGGTTTAAATTTCCCGGGTTTAAATTTCCCGGGTTTAAATTTCCCGGGTTTAAATTTCCCGGGTTTAAATTTCCCGGGTTTAAATTTCCCGGGTTTAAATTTCCC"
+    },
+    {
+      "id": 39,
+      "name": "Flounder",
+      "scientific_name": "Platichthys flesus",
+      "habitat": "Sandy and muddy bottoms",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 55.0, "lng": 12.0},
+      "region": "Baltic Sea",
+      "sample_sequence": "GGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACCGGTACC"
+    },
+    {
+      "id": 40,
+      "name": "Halibut",
+      "scientific_name": "Hippoglossus hippoglossus",
+      "habitat": "Continental shelf waters",
+      "conservation": "Endangered",
+      "coordinates": {"lat": 65.0, "lng": -18.0},
+      "region": "Iceland",
+      "sample_sequence": "CCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGG"
+    },
+    {
+      "id": 41,
+      "name": "Mackerel",
+      "scientific_name": "Scomber scombrus",
+      "habitat": "Temperate and tropical seas",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 50.0, "lng": -4.0},
+      "region": "English Channel",
+      "sample_sequence": "TTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAA"
+    },
+    {
+      "id": 42,
+      "name": "Sardine",
+      "scientific_name": "Sardina pilchardus",
+      "habitat": "Coastal waters",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 41.0, "lng": 2.0},
+      "region": "Mediterranean Sea",
+      "sample_sequence": "AACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTT"
+    },
+    {
+      "id": 43,
+      "name": "Anchovy",
+      "scientific_name": "Engraulis encrasicolus",
+      "habitat": "Coastal and estuarine waters",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 43.0, "lng": 7.0},
+      "region": "French Riviera",
+      "sample_sequence": "GGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACC"
+    },
+    {
+      "id": 44,
+      "name": "Sea Bass",
+      "scientific_name": "Dicentrarchus labrax",
+      "habitat": "Coastal waters and estuaries",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 51.0, "lng": 1.0},
+      "region": "English Channel",
+      "sample_sequence": "CGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATTCCGGAATT"
+    },
+    {
+      "id": 45,
+      "name": "Red Snapper",
+      "scientific_name": "Lutjanus campechanus",
+      "habitat": "Continental shelf waters",
+      "conservation": "Vulnerable",
+      "coordinates": {"lat": 29.0, "lng": -89.0},
+      "region": "Gulf of Mexico",
+      "sample_sequence": "AATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCC"
+    },
+    {
+      "id": 46,
+      "name": "Sea Bream",
+      "scientific_name": "Sparus aurata",
+      "habitat": "Coastal waters and estuaries",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 37.0, "lng": 15.0},
+      "region": "Sicily",
+      "sample_sequence": "TTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGG"
+    },
+    {
+      "id": 47,
+      "name": "Mullet",
+      "scientific_name": "Mugil cephalus",
+      "habitat": "Coastal waters worldwide",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 33.0, "lng": 35.0},
+      "region": "Eastern Mediterranean",
+      "sample_sequence": "CCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAA"
+    },
+    {
+      "id": 48,
+      "name": "John Dory",
+      "scientific_name": "Zeus faber",
+      "habitat": "Continental shelf waters",
+      "conservation": "Least Concern",
+      "coordinates": {"lat": 45.0, "lng": -1.0},
+      "region": "Bay of Biscay",
+      "sample_sequence": "GGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATT"
+    },
+    {
+      "id": 49,
+      "name": "Monkfish",
+      "scientific_name": "Lophius piscatorius",
+      "habitat": "Deep continental shelf waters",
+      "conservation": "Near Threatened",
+      "coordinates": {"lat": 58.0, "lng": -8.0},
+      "region": "North Atlantic",
+      "sample_sequence": "CAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGC"
+    },
+    {
+      "id": 50,
+      "name": "Coelacanth",
+      "scientific_name": "Latimeria chalumnae",
+      "habitat": "Deep rocky slopes",
+      "conservation": "Critically Endangered",
+      "coordinates": {"lat": -25.0, "lng": 32.0},
+      "region": "South Africa",
+      "sample_sequence": "ATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCAATTGGCCA"
+    }
+  ],
+  "info": {
+    "dataset_name": "Expanded Marine Species DNA Database",
+    "version": "2.0",
+    "species_count": 50,
+    "description": "Comprehensive DNA sequences for marine species classification using k-mer analysis",
+    "sequence_length": "~200 base pairs",
+    "analysis_method": "k-mer frequency with cosine similarity",
+    "geographic_coverage": "Global marine ecosystems"
+  }
+}
