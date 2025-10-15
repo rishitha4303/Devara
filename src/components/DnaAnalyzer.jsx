@@ -128,10 +128,10 @@ const DnaAnalyzer = () => {
         {/* Enhanced Header */}
         <div style={{
           textAlign: 'center',
-          marginBottom: '25px',
-          padding: '25px',
+          marginBottom: '20px',
+          padding: '20px',
           background: 'rgba(0, 40, 80, 0.85)',
-          borderRadius: '25px',
+          borderRadius: '20px',
           backdropFilter: 'blur(20px)',
           border: '1px solid rgba(255, 255, 255, 0.3)',
           boxShadow: '0 20px 40px rgba(0, 0, 0, 0.2), 0 0 30px rgba(0, 150, 255, 0.1)',
@@ -149,7 +149,7 @@ const DnaAnalyzer = () => {
           }}></div>
           <h1 style={{ 
             margin: '0',
-            fontSize: '3.2rem',
+            fontSize: '2.4rem',
             color: 'white',
             fontWeight: '900',
             textShadow: '0 0 30px rgba(100, 200, 255, 0.8), 0 2px 4px rgba(0, 0, 0, 0.5)',
@@ -160,8 +160,8 @@ const DnaAnalyzer = () => {
             🌊 Marine DNA Species Classifier
           </h1>
           <p style={{ 
-            margin: '20px 0 0 0',
-            fontSize: '1.3rem',
+            margin: '15px 0 0 0',
+            fontSize: '1.1rem',
             color: 'rgba(255, 255, 255, 0.95)',
             textShadow: '1px 1px 3px rgba(0, 0, 0, 0.8)',
             fontWeight: '500',
@@ -277,10 +277,10 @@ const DnaAnalyzer = () => {
         {/* Enhanced Input Form */}
         {viewMode === 'form' && (
           <div style={{ 
-            marginBottom: '25px',
-            padding: '25px',
+            marginBottom: '20px',
+            padding: '20px',
             background: 'rgba(255, 255, 255, 0.15)',
-            borderRadius: '25px',
+            borderRadius: '20px',
             backdropFilter: 'blur(20px)',
             border: '1px solid rgba(255, 255, 255, 0.25)',
             boxShadow: '0 20px 40px rgba(0, 0, 0, 0.15), 0 0 20px rgba(0, 150, 255, 0.1)',
@@ -299,7 +299,7 @@ const DnaAnalyzer = () => {
             
             <h3 style={{ 
               color: 'white',
-              fontSize: '1.8rem',
+              fontSize: '1.5rem',
               textAlign: 'center',
               marginBottom: '8px',
               fontWeight: '700',
@@ -312,7 +312,7 @@ const DnaAnalyzer = () => {
               textAlign: 'center',
               marginBottom: '20px',
               textShadow: '1px 1px 2px rgba(0, 0, 0, 0.7)',
-              fontSize: '1rem',
+              fontSize: '0.9rem',
               fontWeight: '500',
               position: 'relative',
               zIndex: 1
@@ -694,9 +694,9 @@ const DnaAnalyzer = () => {
               color: 'rgba(255, 255, 255, 0.9)',
               fontSize: '1rem'
             }}>
-              <li>Go to "🧪 Input Form" tab</li>
-              <li>Click "📊 Load Batch Sample" or enter DNA sequences</li>
-              <li>Click "🚀 Analyze" button</li>
+              <li>Go to " Input Form" tab</li>
+              <li>Click " Load Batch Sample" or enter DNA sequences</li>
+              <li>Click " Analyze" button</li>
               <li>Return to this Map View to see ocean markers</li>
             </ol>
             <button 
